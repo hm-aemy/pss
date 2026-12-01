@@ -1,0 +1,9 @@
+/target
+# Examples extracted from the Accellera PSS spec (copyrighted) – local use only
+/tests/corpus/spec/
+
+# The PSS specification (Accellera copyright) – local reference only
+/*.pdf
+/spec/
+/.venv/
+__pycache__/
