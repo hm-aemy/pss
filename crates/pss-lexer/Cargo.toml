@@ -4,3 +4,4 @@ description = "PSS 3.1 lexer and syntax kinds"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
+license.workspace = true
