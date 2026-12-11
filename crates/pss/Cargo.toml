@@ -1,0 +1,17 @@
+# SPDX-FileCopyrightText: 2026 HM Munich University of Applied Sciences, Stefan Wallentowitz
+#
+# SPDX-License-Identifier: MIT
+
+[package]
+name = "pss"
+description = "Command-line tool for the Portable Stimulus Standard (PSS 3.1)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+pss-lexer.workspace = true
+clap.workspace = true
+ariadne.workspace = true

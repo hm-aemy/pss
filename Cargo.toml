@@ -15,5 +15,9 @@ repository = "https://github.com/hm-aemy/pss"
 
 
 [workspace.dependencies]
+pss-lexer = { path = "crates/pss-lexer", version = "0.0.2" }
+
 logos = "0.16"
 text-size = "1.1"
+clap = { version = "4", features = ["derive"] }
+ariadne = "0.6"
