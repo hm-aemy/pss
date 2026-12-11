@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 HM Munich University of Applied Sciences, Stefan Wallentowitz
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 # Developing pss
 
 Architecture, workflow and implementation notes. For what is supported, see
@@ -24,3 +30,12 @@ python3 -m venv .venv && .venv/bin/pip install pymupdf
 
 A handful of examples contain spec typography (`…`, `—`, curly quotes) and
 are not valid PSS.
+
+## Git hooks
+
+`.githooks/pre-commit` refuses a commit when `cargo fmt --all --check`
+fails, the same check CI runs. Enable it once per clone:
+
+```sh
+git config core.hooksPath .githooks
+```

@@ -1,0 +1,6 @@
+version = 1
+
+[[annotations]]
+path = ["Cargo.lock", "crates/**/test_data/**"]
+SPDX-FileCopyrightText = "2026 HM Munich Unversity of Applied Sciences, Stefan Wallentowitz"
+SPDX-License-Identifier = "MIT"

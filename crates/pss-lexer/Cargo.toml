@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 HM Munich University of Applied Sciences, Stefan Wallentowitz
+#
+# SPDX-License-Identifier: MIT
+
 [package]
 name = "pss-lexer"
 description = "PSS 3.1 lexer and syntax kinds"

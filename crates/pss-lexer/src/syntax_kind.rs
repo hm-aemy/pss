@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 HM Munich University of Applied Sciences, Stefan Wallentowitz
+//
+// SPDX-License-Identifier: MIT
+
 //! The single `SyntaxKind` enum shared by lexer, parser and syntax tree.
 //!
 //! Token kinds, keywords and node kinds all live here so that the rowan tree

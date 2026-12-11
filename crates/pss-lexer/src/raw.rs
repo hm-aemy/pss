@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 HM Munich University of Applied Sciences, Stefan Wallentowitz
+//
+// SPDX-License-Identifier: MIT
+
 //! The logos-generated raw tokenizer. Keywords and punctuation are resolved
 //! to [`SyntaxKind`]s afterwards so that their spelling lives in one place.
 

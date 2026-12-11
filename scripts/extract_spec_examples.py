@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+
+# SPDX-FileCopyrightText: 2026 HM Munich University of Applied Sciences, Stefan Wallentowitz
+#
+# SPDX-License-Identifier: CC0-1.0
+
 """Extract the numbered code examples from the PSS specification PDF.
 
 Usage (needs PyMuPDF: `pip install pymupdf`):

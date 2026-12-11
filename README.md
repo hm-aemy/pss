@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 HM Munich University of Applied Sciences, Stefan Wallentowitz
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 # pss — a Portable Stimulus Standard (PSS 3.1) toolchain in Rust
 
 A PSS 3.1 front end and test generator, in development.

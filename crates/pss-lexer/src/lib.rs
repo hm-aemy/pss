@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 HM Munich University of Applied Sciences, Stefan Wallentowitz
+//
+// SPDX-License-Identifier: MIT
+
 //! Lexer for the Portable Stimulus Standard (PSS 3.1).
 //!
 //! The lexer is *lossless*: every byte of the input belongs to exactly one
@@ -13,9 +17,8 @@ pub use text_size::{TextRange, TextSize};
 
 use logos::Logos;
 
-
 /// Raw tokens produced by the lexer
-/// 
+///
 /// The raw tokens are mapped to [`SyntaxKind`]s and their appearance here. This
 /// is where keywords and punctuation are resolved to their own kinds so that
 /// their spelling lives in one place. The mapping is deliberately permissive so
@@ -94,7 +97,7 @@ fn is_contiguous(tokens: &[Token], len: usize) -> bool {
         }
         pos = t.range.end();
     }
-    pos == TextSize::new(len.try_into().unwrap())    
+    pos == TextSize::new(len.try_into().unwrap())
 }
 
 /// Renders tokens and errors one per line
