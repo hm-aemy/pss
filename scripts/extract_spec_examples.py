@@ -59,6 +59,11 @@ class Line:
         stray = "".join(s["text"] for s in visible if not is_mono(s["font"]))
         has_mono = any(is_mono(s["font"]) for s in visible)
         self.mono = not stray or (has_mono and not stray.strip("{}();, "))
+        # Bulleted lists in the prose set their items, and the em-dash bullet
+        # itself, in Courier. When such a list ends a page and an example
+        # starts the next one, the list would be taken as part of the example.
+        if self.text.startswith("—"):
+            self.mono = False
         self.x0 = self.spans[0]["bbox"][0]
         self.size = max(s["size"] for s in self.spans)
 
@@ -153,7 +158,20 @@ def render(block: list[Line]) -> str:
             gap = l.y - block[k - 1].y
             out.extend([""] * min(2, max(0, round(gap / line_h) - 1)))
         out.append(l.render(x_origin, char_w))
-    return "\n".join(out) + "\n"
+    return clean_typography("\n".join(out) + "\n")
+
+
+# The PDF turns straight quotes into curly ones; PSS only knows the straight.
+QUOTES = str.maketrans({"“": '"', "”": '"', "‘": "'", "’": "'"})
+
+
+def clean_typography(code: str) -> str:
+    """Undoes the typesetting of the PDF so that the examples lex as PSS.
+
+    `…` marks code that the spec leaves out. It becomes a comment, which
+    keeps the meaning and is valid PSS.
+    """
+    return code.translate(QUOTES).replace("…", "/*…*/")
 
 
 def main() -> None:

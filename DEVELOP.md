@@ -28,8 +28,10 @@ python3 -m venv .venv && .venv/bin/pip install pymupdf
 .venv/bin/python scripts/extract_spec_examples.py Portable_Test_Stimulus_Standard_v3.1.pdf tests/corpus/spec
 ```
 
-A handful of examples contain spec typography (`…`, `—`, curly quotes) and
-are not valid PSS.
+The script undoes the typesetting of the PDF: curly quotes become straight
+ones, and `…`, which marks code the spec leaves out, becomes the comment
+`/*…*/`. All examples lex without errors (`cargo test -p pss-lexer
+spec_examples`).
 
 ## Git hooks
 
