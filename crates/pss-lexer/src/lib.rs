@@ -17,13 +17,12 @@ pub use text_size::{TextRange, TextSize};
 
 use logos::Logos;
 
-/// Raw tokens produced by the lexer
+/// A token produced by the lexer
 ///
-/// The raw tokens are mapped to [`SyntaxKind`]s and their appearance here. This
-/// is where keywords and punctuation are resolved to their own kinds so that
-/// their spelling lives in one place. The mapping is deliberately permissive so
-/// that malformed identifiers and literals stay one token; the [`check_ident`]
-/// and [`check_int`] functions report what is wrong with them.
+/// A token is a [`SyntaxKind`] and the range of source text it covers.
+/// Keywords and punctuation get their own kinds. A malformed literal, such as
+/// `8'b102`, still becomes a single token; what is wrong with it is reported
+/// as a [`LexError`].
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub struct Token {
     pub kind: SyntaxKind,

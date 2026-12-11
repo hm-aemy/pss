@@ -20,9 +20,8 @@ pub(crate) enum RawToken {
     #[token("/*", block_comment)]
     BlockComment(bool),
 
-    // Identifiers (B.1). The patterns are deliberately permissive so a
-    // malformed identifier stays one token; `check_ident` reports what is wrong
-    // with it.
+    // Identifiers (B.1). Keywords also match here and are told apart in
+    // `to_kind`.
     #[regex(r"[a-zA-Z_][a-zA-Z0-9_]*")]
     Ident,
 
