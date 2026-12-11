@@ -1,0 +1,12 @@
+#!/bin/sh
+# SPDX-FileCopyrightText: HM Munich Unversity of Applied Sciences, Stefan Wallentowitz
+#
+# SPDX-License-Identifier: CC0-1.0
+
+# Refuse the commit if the code is not formatted, like the CI check does.
+# Enable with: git config core.hooksPath .githooks
+
+if ! cargo fmt --all --check >/dev/null 2>&1; then
+    echo "pre-commit: code is not formatted. Run 'cargo fmt --all', stage the changes and commit again." >&2
+    exit 1
+fi
