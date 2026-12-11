@@ -21,3 +21,4 @@ logos = "0.16"
 text-size = "1.1"
 clap = { version = "4", features = ["derive"] }
 ariadne = "0.6"
+expect-test = "1.5"
