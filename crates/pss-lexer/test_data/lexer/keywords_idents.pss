@@ -1,0 +1,4 @@
+component pss_top { action A { rand bit[8] x; } }
+foo _bar baz9 \esc$aped+id action_x
+annotation soft randomize forall dist mutable numeric overlap eventually atomic cover disable instance
+for init \a+b\€ @my_annot(x = 1)

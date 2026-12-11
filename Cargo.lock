@@ -224,6 +224,7 @@ name = "pss-lexer"
 version = "0.0.2"
 dependencies = [
  "logos",
+ "test-utils",
  "text-size",
 ]
 

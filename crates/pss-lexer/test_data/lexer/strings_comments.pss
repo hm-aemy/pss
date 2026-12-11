@@ -1,0 +1,7 @@
+// line comment
+/* block
+   comment */
+"plain \"escaped\" string"
+"""
+  triple {{x}} "quoted" ""
+"""

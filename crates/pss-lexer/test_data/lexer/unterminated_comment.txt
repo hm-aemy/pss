@@ -1,0 +1,4 @@
+IDENT@0..1 "a"
+WHITESPACE@1..2 " "
+COMMENT@2..18 "/* never closed\n"
+error 2..18: unterminated block comment

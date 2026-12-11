@@ -1,0 +1,8 @@
+COMMENT@0..15 "// line comment"
+WHITESPACE@15..16 "\n"
+COMMENT@16..38 "/* block\n   comment */"
+WHITESPACE@38..39 "\n"
+STRING@39..65 "\"plain \\\"escaped\\\" string\""
+WHITESPACE@65..66 "\n"
+TRIPLE_STRING@66..100 "\"\"\"\n  triple {{x}} \"quoted\" \"\"\n\"\"\""
+WHITESPACE@100..101 "\n"

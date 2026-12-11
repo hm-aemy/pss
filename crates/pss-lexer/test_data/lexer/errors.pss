@@ -1,0 +1,3 @@
+x = "unterminated
+y = @ $ #
+""" never closed

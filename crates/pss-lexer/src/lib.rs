@@ -137,15 +137,14 @@ mod tests {
         }
     }
 
-    /// Bad input becomes `ERROR` tokens and errors; lexing goes on and the
-    /// tokens still cover the whole input.
+    /// Bad input becomes `ERROR` tokens and errors, and lexing goes on.
+    /// (That the tokens still cover the whole input is checked in
+    /// `tests/lexer.rs`.)
     #[test]
     fn errors_do_not_stop_lexing() {
         use SyntaxKind::*;
         let src = "a # b /* c";
         let lexed = lex(src);
-        let text: String = lexed.tokens.iter().map(|t| &src[t.range]).collect();
-        assert_eq!(text, src);
         assert_eq!(
             kinds(src),
             [
