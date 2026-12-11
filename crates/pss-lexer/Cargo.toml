@@ -4,11 +4,12 @@
 
 [package]
 name = "pss-lexer"
-description = "PSS 3.1 lexer and syntax kinds"
+description = "PSS 3.1 lexer"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
+repository.workspace = true
 
 [dependencies]
 logos.workspace = true
