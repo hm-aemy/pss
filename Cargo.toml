@@ -8,3 +8,7 @@ edition = "2024"
 rust-version = "1.85"
 license = "MIT"
 
+
+[workspace.dependencies]
+logos = "0.16"
+text-size = "1.1"
